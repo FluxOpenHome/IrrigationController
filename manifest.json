@@ -1,14 +1,14 @@
 {
   "name": "Irrigation Controller",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "md5": "f2c4ea41e0f16901277f95f2e4bc0ba0",
-        "path": "https://github.com/FluxOpenHome/IrrigationController/releases/download/v1.2.7/irrigation-controller-1.2.7.ota.bin",
-        "release_url": "https://github.com/FluxOpenHome/IrrigationController/releases/tag/v1.2.7",
-        "summary": "Update 1.2.7"
+        "md5": "036c1e8b986a439787e5d9cfe9d91ec8",
+        "path": "https://app.fluxopenhome.com/firmware/ha/v1.2.8/irrigation-controller-1.2.8.ota.bin",
+        "release_url": "https://github.com/FluxOpenHome/IrrigationController/releases/tag/v1.2.8",
+        "summary": "Fix timezone bug causing schedule to run one day early (America/New_York)"
       }
     }
   ]
